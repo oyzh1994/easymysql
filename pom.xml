@@ -107,6 +107,11 @@
             <artifactId>junit</artifactId>
             <scope>test</scope>
         </dependency>
+        
+        <dependency>
+            <groupId>io.github.oyzh1994</groupId>
+            <artifactId>fx-db</artifactId>
+        </dependency>
     </dependencies>
 
 </project>
